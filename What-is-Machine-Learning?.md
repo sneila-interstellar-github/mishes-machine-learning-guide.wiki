@@ -1,0 +1,1 @@
+Machine Learning can simply be put as;
